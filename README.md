@@ -1,0 +1,1 @@
+# smart-chess-insight
