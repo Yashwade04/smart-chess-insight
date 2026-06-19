@@ -1,3 +1,4 @@
+# smart-chess-insight
 # ♟️ Smart Chess Insight
 
 A modern, browser-based chess analysis and gameplay platform built with **Next.js**, **React**, and **Stockfish**. Analyze your games from Lichess and Chess.com, play against the Stockfish engine directly in your browser, and manage a personal game database — all without any server-side processing.
